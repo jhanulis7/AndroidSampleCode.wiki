@@ -7,3 +7,4 @@
 
 ## GMS
 - [FCM 앱서버관점](https://donghun.dev/Firebase-Cloud-Messaging)
+- [FCM XMPP Protocol](https://firebase.google.com/docs/cloud-messaging/xmpp-server-ref?hl=ko)
