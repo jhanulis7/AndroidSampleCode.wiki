@@ -23,7 +23,7 @@
 - [Compose lifecycle](https://medium.com/@ncubes1999/how-to-listen-to-activity-lifecycle-events-in-jetpack-compose-510f1b5e54a)
 - [What’s new in the Jetpack Compose August ’23 release](https://medium.com/@andkemal/whats-new-in-the-jetpack-compose-august-23-release-7c7385284dad)
 - [keyboard](https://blog.canopas.com/keyboard-handling-in-jetpack-compose-all-you-need-to-know-3e6fddd30d9a)
-
+- [Implement Horizontal and Vertical ViewPager in Jetpack Compose](https://betterprogramming.pub/implement-horizontal-and-vertical-viewpager-in-jetpack-compose-a7a91f2ac746)
 ## MediumRepos
 ### Table of contents:
 - [2 Ways to Request Permissions in Jetpack Compose](https://github.com/Giga99/MediumRepos#permissions)
