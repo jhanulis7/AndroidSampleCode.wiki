@@ -6,3 +6,6 @@
 
 ### System App Reference Repo
 - [Dialer](https://github.com/flywithu/Simple-Dialer)
+
+### Android 
+- [processlifecycleowner](https://medium.com/trendyol-tech/android-architecture-components-processlifecycleowner-26aa905d4bc5)
