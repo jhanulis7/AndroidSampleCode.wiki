@@ -26,7 +26,7 @@
 
 ## MediumRepos
 ### Table of contents:
-[2 Ways to Request Permissions in Jetpack Compose](https://github.com/Giga99/MediumRepos#permissions)
+- [2 Ways to Request Permissions in Jetpack Compose](https://github.com/Giga99/MediumRepos#permissions)
 - [Implement Horizontal and Vertical ViewPager in Jetpack Compose](https://github.com/Giga99/MediumRepos#viewpager)
 - [Android Access Token Logic with Retrofit OkHttp Interceptors](https://github.com/Giga99/MediumRepos#interceptors)
 - [Implement Bottom Sheet in Jetpack Compose](https://github.com/Giga99/MediumRepos#bottomsheet)
