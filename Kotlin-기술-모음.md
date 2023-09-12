@@ -7,3 +7,4 @@
 - [combine, zip, concat 차이](https://velog.io/@haze5959/Zip-Merge-CombineLatest-Concat-%EB%B9%84%EA%B5%90)
 - [Kotlin Delegation](https://medium.com/@manuchekhrdev/what-is-delegation-interface-in-kotlin-da6dea4cb3be)
 - [Kotlin DSL](https://browngoo.tistory.com/21)
+- [Kotlin에서 Socket.IO를 사용하여 실시간 애플리케이션 구축](https://blog.stackademic.com/building-real-time-applications-with-socket-io-in-kotlin-e20ffc205e63)
