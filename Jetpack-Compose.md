@@ -24,6 +24,19 @@
 - [What’s new in the Jetpack Compose August ’23 release](https://medium.com/@andkemal/whats-new-in-the-jetpack-compose-august-23-release-7c7385284dad)
 - [keyboard](https://blog.canopas.com/keyboard-handling-in-jetpack-compose-all-you-need-to-know-3e6fddd30d9a)
 
+## MediumRepos
+### Table of contents:
+[2 Ways to Request Permissions in Jetpack Compose](https://github.com/Giga99/MediumRepos#permissions)
+- [Implement Horizontal and Vertical ViewPager in Jetpack Compose](https://github.com/Giga99/MediumRepos#viewpager)
+- [Android Access Token Logic with Retrofit OkHttp Interceptors](https://github.com/Giga99/MediumRepos#interceptors)
+- [Implement Bottom Sheet in Jetpack Compose](https://github.com/Giga99/MediumRepos#bottomsheet)
+- [Integrate Google Maps into the Jetpack Compose app](https://github.com/Giga99/MediumRepos#maps)
+- [Jetpack Compose Clean Navigation](https://github.com/Giga99/MediumRepos#navigation)
+- [Jetpack Compose Swipe to Refresh](https://github.com/Giga99/MediumRepos#swipe-to-refresh)
+- [Jetpack Compose Pagination](https://github.com/Giga99/MediumRepos#pagination)
+- [Jetpack Compose: Clean and Encapsulated Composables](https://github.com/Giga99/MediumRepos#encapsulated-composables)
+- [Jetpack Compose List Sticky Header](https://github.com/Giga99/MediumRepos#list-sticky-header)
+
 ## Animation
 - [Animation Component with Compose](https://medium.com/mobile-app-development-publication/animation-component-with-compose-5bc962c94c39)
 - [Compose Animation Codelab-Jetpack Compose의 요소 애니메이션](https://developer.android.com/codelabs/jetpack-compose-animation?hl=ko#5)
