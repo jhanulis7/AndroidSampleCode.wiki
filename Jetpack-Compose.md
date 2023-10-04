@@ -1,4 +1,6 @@
- - [Jetpack Compose internals](https://jorgecastillo.dev/book/)
+- [Mastering Nested Navigation in Jetpack Compose: A Comprehensive Guide with Real-World Examples](https://rezaramesh.medium.com/mastering-nested-navigation-in-jetpack-compose-a-comprehensive-guide-with-real-world-examples-3bdfc8589d98)
+- [Best Practices for Compose Navigation in Multi-Module Project](https://proandroiddev.com/best-practices-for-compose-navigation-in-multi-module-project-eec79ddcef4d) 
+- [Jetpack Compose internals](https://jorgecastillo.dev/book/)
  - [Jetpack Compose 분석하기](https://sungbin.land/jetpack-compose-%EB%B6%84%EC%84%9D%ED%95%98%EA%B8%B0-%EB%AA%A9%EC%B0%A8-9d0c26d2efdc)
  - [[2022 찰스의 안드로이드 컨퍼런스] Jetpack Compose, 어디까지 알고 있을까?](https://sungbin.land/jetpack-compose-%E1%84%8B%E1%85%A5%E1%84%83%E1%85%B5%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%8B%E1%85%A1%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8B%E1%85%B5%E1%86%BB%E1%84%8B%E1%85%B3%E1%86%AF%E1%84%81%E1%85%A1-%EB%AF%B8%EA%B3%B5%EA%B0%9C-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%B6%94%EA%B0%80-%EB%B0%8F-%EC%95%BD%EA%B0%84%EC%9D%98-%ED%9B%84%EA%B8%B0-ff35cd43e4c3)
  - [NAVER-Map-Compose 분석](https://jisungbin.medium.com/naver-map-compose-%EB%B6%84%EC%84%9D-c4a6709149a7)
