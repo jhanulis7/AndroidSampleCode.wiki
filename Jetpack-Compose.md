@@ -1,3 +1,4 @@
+- [Lazy List Animation](https://medium.com/@gregkorossy/animating-lazylist-items-in-jetpack-compose-6b40f94aaa1a)
 - [How to use jetpack compose in Android Service](https://www.techyourchance.com/jetpack-compose-inside-android-service/)
 - [Mastering Nested Navigation in Jetpack Compose: A Comprehensive Guide with Real-World Examples](https://rezaramesh.medium.com/mastering-nested-navigation-in-jetpack-compose-a-comprehensive-guide-with-real-world-examples-3bdfc8589d98)
 - [Best Practices for Compose Navigation in Multi-Module Project](https://proandroiddev.com/best-practices-for-compose-navigation-in-multi-module-project-eec79ddcef4d) 
