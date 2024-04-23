@@ -3,6 +3,7 @@
 - [Android(Kotlin) / 현재위치 txt 파일로 저장](https://se-jung-h.tistory.com/entry/AndroidKotlin-%ED%98%84%EC%9E%AC%EC%9C%84%EC%B9%98-txt-%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EC%A0%80%EC%9E%A5)
 - [AIDL](https://medium.com/mj-studio/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80-%EC%95%84%EC%84%B8%EC%9A%94-2-2-bound-service-ipc-87237c4a38ca)
 - [AIDL SampleCode](https://gitlab.com/iroiroys/aidl-test-sample)
+- [App Foreground/Background 처리 만들기](https://jason-api.tistory.com/85)
 
 ### System App Reference Repo
 - [Dialer](https://github.com/flywithu/Simple-Dialer)
