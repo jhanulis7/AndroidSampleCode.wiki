@@ -10,6 +10,7 @@
 ### Android 기술 모음
 - [processlifecycleowner](https://medium.com/trendyol-tech/android-architecture-components-processlifecycleowner-26aa905d4bc5)
 - [StatusBar size 구하기](https://black-jin0427.tistory.com/230)
+- [앱에 더 넓은 화면에 콘텐츠 표시](https://developer.android.com/develop/ui/views/layout/edge-to-edge?hl=ko)
 
 ### Design Pattern
 - [Design Pattern 아주 잘 정리된 글](https://proandroiddev.com/design-patterns-and-architecture-the-android-developer-roadmap-part-4-a710a29166cd)
